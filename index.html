@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>index</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    #toggleText {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <p>index要素の非表示</p>
+  <button id="toggleButton">表示/非表示</button>
+  <div id="toggleText">ここに表示されるテキスト</div>
+  <script>
+    document.getElementById("toggleButton").addEventListener("click", function() {
+      var text = document.getElementById("toggleText");
+      text.style.display = (text.style.display === "none") ? "block" : "none";
+    });
+  </script>
+</body>
+</html>
